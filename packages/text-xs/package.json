@@ -1,0 +1,49 @@
+{
+  "name": "@emlet/text-xs",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Emlet XS English text model, 256 dimensions",
+  "main": "./dist/model.cjs",
+  "exports": {
+    ".": {
+      "import": "./dist/model.mjs",
+      "require": "./dist/model.cjs"
+    },
+    "./pack.json": "./dist/pack.json",
+    "./model.rom": "./dist/models/xs.rom",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "license": "SEE LICENSE IN dist/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/basedwon/emlet.git",
+    "directory": "packages/text-xs"
+  },
+  "author": "Basedwon <basedwon@tuta.com>",
+  "homepage": "https://github.com/basedwon/emlet/tree/master/packages/text-xs",
+  "bugs": {
+    "url": "https://github.com/basedwon/emlet/issues"
+  },
+  "keywords": [
+    "ai",
+    "emlet",
+    "embedding",
+    "embedding-model",
+    "text",
+    "semantic-search",
+    "nlp",
+    "offline",
+    "compact-model",
+    "256d",
+    "vector-embeddings",
+    "browser",
+    "javascript"
+  ]
+}

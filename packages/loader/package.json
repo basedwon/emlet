@@ -1,0 +1,63 @@
+{
+  "name": "@emlet/loader",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Explicit Node and browser model pack loading and integrity verification",
+  "main": "./dist/node.js",
+  "browser": "./dist/browser.mjs",
+  "exports": {
+    ".": {
+      "browser": "./dist/browser.mjs",
+      "node": "./dist/node.js",
+      "default": "./dist/browser.mjs"
+    },
+    "./node": "./dist/node.js",
+    "./browser": "./dist/browser.mjs",
+    "./models": {
+      "node": "./dist/models.js"
+    },
+    "./browser-models": "./dist/browser-models.mjs",
+    "./packs": {
+      "import": "./dist/packs.mjs",
+      "require": "./dist/packs.js"
+    },
+    "./family": {
+      "import": "./dist/family.mjs",
+      "require": "./dist/family.js"
+    },
+    "./compatibility": {
+      "browser": "./dist/compatibility.mjs",
+      "import": "./dist/compatibility.mjs",
+      "require": "./dist/compatibility.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/basedwon/emlet.git",
+    "directory": "packages/loader"
+  },
+  "author": "Basedwon <basedwon@tuta.com>",
+  "homepage": "https://github.com/basedwon/emlet/tree/master/packages/loader",
+  "bugs": {
+    "url": "https://github.com/basedwon/emlet/issues"
+  },
+  "keywords": [
+    "emlet",
+    "model-loader",
+    "model-pack",
+    "cache",
+    "integrity",
+    "browser",
+    "offline",
+    "javascript",
+    "webcrypto"
+  ],
+  "license": "SEE LICENSE IN dist/LICENSE"
+}

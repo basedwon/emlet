@@ -57,3 +57,22 @@ typings/
 # dotenv environment variables file
 .env
 
+node_modules/
+**/dist/
+*.tgz
+
+# Generated delivery custody: small runtime and descriptors only.
+!/packages/emlet/dist/
+!/packages/emlet/dist/**
+!/packages/loader/dist/
+!/packages/loader/dist/**
+!/packages/text-xs/dist/
+!/packages/text-xs/dist/**
+!/packages/text-md/dist/
+!/packages/text-md/dist/**
+!/packages/text-lg/dist/
+!/packages/text-lg/dist/**
+/packages/text-md/dist/models/
+/packages/text-lg/dist/models/
+/packages/image/dist/
+/release/

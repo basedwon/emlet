@@ -1,0 +1,92 @@
+{
+  "name": "emlet",
+  "version": "0.2.0",
+  "private": false,
+  "description": "An embedding engine built for the sovereign web.",
+  "type": "module",
+  "main": "./dist/node.cjs",
+  "types": "./dist/emlet.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/emlet.d.ts",
+      "browser": "./dist/browser.mjs",
+      "node": {
+        "import": "./dist/node.mjs",
+        "require": "./dist/node.cjs"
+      },
+      "default": "./dist/browser.mjs"
+    },
+    "./loader/node": "./dist/internal/loader/node.js",
+    "./loader/browser": "./dist/internal/loader/browser.mjs",
+    "./packs/*": "./dist/packs/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "license": "SEE LICENSE IN dist/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/basedwon/emlet.git",
+    "directory": "packages/emlet"
+  },
+  "dependencies": {
+    "@emlet/text-xs": "0.1.0"
+  },
+  "peerDependencies": {
+    "@emlet/image": "0.1.0",
+    "@emlet/text-md": "0.1.0",
+    "@emlet/text-lg": "0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "@emlet/image": {
+      "optional": true
+    },
+    "@emlet/text-md": {
+      "optional": true
+    },
+    "@emlet/text-lg": {
+      "optional": true
+    }
+  },
+  "author": "Basedwon <basedwon@tuta.com>",
+  "homepage": "https://github.com/basedwon/emlet#readme",
+  "bugs": {
+    "url": "https://github.com/basedwon/emlet/issues"
+  },
+  "keywords": [
+    "ai",
+    "browser",
+    "compact-model",
+    "deterministic",
+    "embedding",
+    "embedding-model",
+    "inference",
+    "javascript",
+    "ml",
+    "model",
+    "nlp",
+    "obfuscated",
+    "offline",
+    "oov",
+    "portable",
+    "search",
+    "semantic",
+    "semantic-search",
+    "semvec",
+    "text",
+    "tokenizer",
+    "vec",
+    "vector",
+    "vector-embeddings",
+    "emlet",
+    "local-first",
+    "privacy",
+    "image-embeddings",
+    "wasm"
+  ]
+}

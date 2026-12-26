@@ -1,0 +1,161 @@
+{
+  "schema": "emlet/model-pack/v1",
+  "family": "text",
+  "model": {
+    "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+    "schema": "emlet/text-family/v1",
+    "size": "md",
+    "words": 65028,
+    "dimensions": 768,
+    "storedDimensions": 256,
+    "role": "query",
+    "language": "en",
+    "normalization": "l2-v1",
+    "scoring": "output-cosine",
+    "algorithm": "emlet-deterministic",
+    "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+    "parameters": {
+      "id": "emlet/native-parameters/v1/3f5f3dde6807351500a4a1ca7a7ba462546496806c5c177e370351342d49f510"
+    },
+    "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+    "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+    "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+    "transform": "pca/a7f7679ac9e32dfcf868a753ee51fe1fe36fbe4ccaceb804747282c2e22bcf66/reconstructed-word-l2-native-compose",
+    "recipe": {
+      "format": "emlet-vector/1",
+      "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+      "role": "query",
+      "transformId": "pca/a7f7679ac9e32dfcf868a753ee51fe1fe36fbe4ccaceb804747282c2e22bcf66",
+      "dimensions": 768,
+      "components": 256,
+      "precision": "int8",
+      "normalization": "none",
+      "endian": "little"
+    },
+    "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+    "sections": {
+      "vectors": {
+        "bytes": 17687616,
+        "sha256": "e898aff8ac0251b1db58d1cf5fede715ece440844ad1c66086c01a23c35a2e92",
+        "offset": 0
+      },
+      "affixes": {
+        "bytes": 125952,
+        "sha256": "eaafb044714deaa7a22d0bc9900e4daa9683f5a8d4e37f6c51b00e73d5059a8f",
+        "offset": 17687616
+      },
+      "metadata": {
+        "bytes": 32450,
+        "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+        "offset": 17813568
+      },
+      "binding": {
+        "bytes": 796621,
+        "sha256": "74ab92f783865e81a93dac51c33d2f2f0909e19f522a1c5ac937b9c0887187ee",
+        "offset": 17846018
+      }
+    },
+    "file": "models/md.rom",
+    "bytes": 18645230,
+    "sha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+    "rowVerification": {
+      "rows": 65028,
+      "allBytesReencoded": true,
+      "originalPqPayloadExact": false
+    },
+    "vocabulary": {
+      "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+      "words": 65028,
+      "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+      "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+    },
+    "transportSource": {
+      "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+      "vocabularySections": {
+        "strings": {
+          "bytes": 507989,
+          "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+        },
+        "indexes": {
+          "bytes": 130056,
+          "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+        },
+        "flags": {
+          "bytes": 65028,
+          "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+        }
+      }
+    },
+    "containerId": "emlet/text-family/v1/233d35c4386e83ca9cdea1894246c51a646c46349b36363d809cc8d314217402",
+    "press": {
+      "format": "emlet/binary-asset/v1",
+      "name": "emlet-text-md",
+      "version": "v1",
+      "kind": "bytes",
+      "role": "model",
+      "compression": "none",
+      "factory": "none",
+      "layers": [],
+      "rawBytes": 18645230,
+      "rawSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+      "compressedBytes": 18645230,
+      "compressedSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+      "pressBytes": 18645230,
+      "pressSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36"
+    }
+  },
+  "runtime": {
+    "id": "emlet/text-runtime/v1",
+    "engine": {
+      "file": "engine.press",
+      "press": {
+        "format": "emlet/layered-press/v2",
+        "name": "emlet-shared-text-engine",
+        "version": "v1",
+        "kind": "engine",
+        "role": "code",
+        "compression": "gzip",
+        "factory": "binary",
+        "layers": [
+          {
+            "name": "open",
+            "salt": "213e4390c73ca755ab4627c76c347e6e",
+            "pepper": "77af54bb50b596ab590bc4d5d5af8eec"
+          },
+          {
+            "name": "shell",
+            "salt": "bec1bf1a57b866c4505d7ecf34b9a32e",
+            "pepper": "4bb496a0600f1fc02241f693d92c314a"
+          },
+          {
+            "name": "core",
+            "salt": "9b923b21d18f4a1eeb3fde6d9daf77d7",
+            "pepper": "d53e24d0158ec7d926958ccf1bad2740"
+          }
+        ],
+        "pressBytes": 19484,
+        "pressSha256": "0c82a582a6c30418a1963b07b6534b759a397120ee562605d0ba29757f6ca5b4",
+        "compressedBytes": 18370,
+        "compressedSha256": "69b438891282fdea2211ede30ac8373b96bcf5134b8a1d4b449cd2d9b8e7736a",
+        "rawBytes": 56791,
+        "rawSha256": "4caf50334ef82668d257cbe4619d8cf3fb6fa47d7455d25415687275442c141a"
+      }
+    }
+  },
+  "license": {
+    "id": "LicenseRef-Emlet-1.0",
+    "url": "https://github.com/basedwon/emlet/blob/master/packages/emlet/dist/LICENSE",
+    "redistribution": "subject-to-license"
+  },
+  "provenance": {
+    "source": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+    "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+    "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+    "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices."
+  },
+  "platforms": [
+    "node",
+    "browser"
+  ],
+  "revision": "dded08ea59c46d3a6adcdf425d57b1c85e9d1dc803bbf4ada419e269b66b5860"
+}

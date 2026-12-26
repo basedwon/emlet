@@ -1,0 +1,1419 @@
+{
+  "schema": "emlet/private-family-distribution/v1",
+  "models": {
+    "xs": {
+      "id": "emlet/text-family/v1/547b572c581422b2180609c0f7ca67aaf9dd664e9390542f9569a43c7c16bdec",
+      "schema": "emlet/text-family/v1",
+      "size": "xs",
+      "words": 65028,
+      "dimensions": 256,
+      "storedDimensions": 256,
+      "role": "query",
+      "language": "en",
+      "normalization": "l2-v1",
+      "scoring": "output-cosine",
+      "algorithm": "emlet-deterministic",
+      "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+      "parameters": {
+        "id": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1"
+      },
+      "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+      "sourceWordsSha256": "8f8607d3a8fdfdd380c406acc0a69dced331f5aa507df0e4d2feef06c16f1d1a",
+      "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:prefix256:retrieval:l2-v1",
+      "transform": "native768-prefix256-renormalize-v1",
+      "recipe": {
+        "schema": "emlet/compressed-word-table/v1",
+        "words": 65028,
+        "dimensions": 256,
+        "role": "query",
+        "normalization": "l2-v1",
+        "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:prefix256:retrieval:l2-v1",
+        "transform": "native768-prefix256-renormalize-v1",
+        "config": {
+          "codebookCodec": "fp16",
+          "codec": "pq8",
+          "name": "pq8-s16-fp16",
+          "pca": null,
+          "subdim": 16
+        },
+        "sections": {
+          "codebooks": {
+            "bytes": 131072,
+            "columns": 16,
+            "dtype": "fp16",
+            "offset": 1040448,
+            "rows": 4096
+          },
+          "codes": {
+            "bytes": 1040448,
+            "columns": 16,
+            "dtype": "u8",
+            "offset": 0,
+            "rows": 65028
+          }
+        }
+      },
+      "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+      "sections": {
+        "vectors": {
+          "bytes": 1171520,
+          "sha256": "fe4bb2204df3b22f520f394d7afe9217201c011ac8e7810c4ff968bfdc150fa4",
+          "offset": 0
+        },
+        "affixes": {
+          "bytes": 41984,
+          "sha256": "0ea131975f426327bef82753f6aabbf284e15298fe2eb0e4b3b7206bc11cac42",
+          "offset": 1171520
+        },
+        "metadata": {
+          "bytes": 32450,
+          "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+          "offset": 1213504
+        }
+      },
+      "file": "models/xs.rom",
+      "bytes": 1248531,
+      "sha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07",
+      "rowVerification": {
+        "rows": 65028,
+        "allBytesReencoded": false,
+        "originalPqPayloadExact": true
+      },
+      "vocabulary": {
+        "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+        "words": 65028,
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+      },
+      "transportSource": {
+        "id": "emlet/text-family/v1/547b572c581422b2180609c0f7ca67aaf9dd664e9390542f9569a43c7c16bdec",
+        "vocabularySections": {
+          "strings": {
+            "bytes": 507989,
+            "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+          },
+          "indexes": {
+            "bytes": 130056,
+            "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+          },
+          "flags": {
+            "bytes": 65028,
+            "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+          }
+        }
+      },
+      "containerId": "emlet/text-family/v1/555d6893af2a8a50851c8fe59eb602d04e60592a57914c94f0039027f1d0cf5a",
+      "press": {
+        "format": "emlet/binary-asset/v1",
+        "name": "emlet-text-xs",
+        "version": "v1",
+        "kind": "bytes",
+        "role": "model",
+        "compression": "none",
+        "factory": "none",
+        "layers": [],
+        "rawBytes": 1248531,
+        "rawSha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07",
+        "compressedBytes": 1248531,
+        "compressedSha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07",
+        "pressBytes": 1248531,
+        "pressSha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07"
+      }
+    },
+    "md": {
+      "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+      "schema": "emlet/text-family/v1",
+      "size": "md",
+      "words": 65028,
+      "dimensions": 768,
+      "storedDimensions": 256,
+      "role": "query",
+      "language": "en",
+      "normalization": "l2-v1",
+      "scoring": "output-cosine",
+      "algorithm": "emlet-deterministic",
+      "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+      "parameters": {
+        "id": "emlet/native-parameters/v1/3f5f3dde6807351500a4a1ca7a7ba462546496806c5c177e370351342d49f510"
+      },
+      "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+      "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+      "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+      "transform": "pca/a7f7679ac9e32dfcf868a753ee51fe1fe36fbe4ccaceb804747282c2e22bcf66/reconstructed-word-l2-native-compose",
+      "recipe": {
+        "format": "emlet-vector/1",
+        "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+        "role": "query",
+        "transformId": "pca/a7f7679ac9e32dfcf868a753ee51fe1fe36fbe4ccaceb804747282c2e22bcf66",
+        "dimensions": 768,
+        "components": 256,
+        "precision": "int8",
+        "normalization": "none",
+        "endian": "little"
+      },
+      "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+      "sections": {
+        "vectors": {
+          "bytes": 17687616,
+          "sha256": "e898aff8ac0251b1db58d1cf5fede715ece440844ad1c66086c01a23c35a2e92",
+          "offset": 0
+        },
+        "affixes": {
+          "bytes": 125952,
+          "sha256": "eaafb044714deaa7a22d0bc9900e4daa9683f5a8d4e37f6c51b00e73d5059a8f",
+          "offset": 17687616
+        },
+        "metadata": {
+          "bytes": 32450,
+          "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+          "offset": 17813568
+        },
+        "binding": {
+          "bytes": 796621,
+          "sha256": "74ab92f783865e81a93dac51c33d2f2f0909e19f522a1c5ac937b9c0887187ee",
+          "offset": 17846018
+        }
+      },
+      "file": "models/md.rom",
+      "bytes": 18645230,
+      "sha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+      "rowVerification": {
+        "rows": 65028,
+        "allBytesReencoded": true,
+        "originalPqPayloadExact": false
+      },
+      "vocabulary": {
+        "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+        "words": 65028,
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+      },
+      "transportSource": {
+        "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+        "vocabularySections": {
+          "strings": {
+            "bytes": 507989,
+            "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+          },
+          "indexes": {
+            "bytes": 130056,
+            "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+          },
+          "flags": {
+            "bytes": 65028,
+            "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+          }
+        }
+      },
+      "containerId": "emlet/text-family/v1/233d35c4386e83ca9cdea1894246c51a646c46349b36363d809cc8d314217402",
+      "press": {
+        "format": "emlet/binary-asset/v1",
+        "name": "emlet-text-md",
+        "version": "v1",
+        "kind": "bytes",
+        "role": "model",
+        "compression": "none",
+        "factory": "none",
+        "layers": [],
+        "rawBytes": 18645230,
+        "rawSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+        "compressedBytes": 18645230,
+        "compressedSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+        "pressBytes": 18645230,
+        "pressSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36"
+      }
+    },
+    "lg": {
+      "id": "emlet/text-family/v1/fdb28bfdd98fc526bfbf19706a3b53606ab391a625a47457ba41a2aab7f6f297",
+      "schema": "emlet/text-family/v1",
+      "size": "lg",
+      "words": 65028,
+      "dimensions": 768,
+      "storedDimensions": 768,
+      "role": "query",
+      "language": "en",
+      "normalization": "l2-v1",
+      "scoring": "output-cosine",
+      "algorithm": "emlet-deterministic",
+      "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+      "parameters": {
+        "id": "emlet/native-parameters/v1/3f5f3dde6807351500a4a1ca7a7ba462546496806c5c177e370351342d49f510"
+      },
+      "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+      "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+      "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+      "transform": "native768",
+      "recipe": {
+        "format": "emlet-vector/1",
+        "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+        "role": "query",
+        "transformId": null,
+        "dimensions": 768,
+        "components": 768,
+        "precision": "int8",
+        "normalization": "none",
+        "endian": "little"
+      },
+      "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+      "sections": {
+        "vectors": {
+          "bytes": 50981952,
+          "sha256": "0f530259b3f2ed2d178a3f9d77f954f5b0d74faf340bf91a816098af1bae0162",
+          "offset": 0
+        },
+        "affixes": {
+          "bytes": 125952,
+          "sha256": "eaafb044714deaa7a22d0bc9900e4daa9683f5a8d4e37f6c51b00e73d5059a8f",
+          "offset": 50981952
+        },
+        "metadata": {
+          "bytes": 32450,
+          "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+          "offset": 51107904
+        },
+        "binding": {
+          "bytes": 405,
+          "sha256": "48ac37d332b7e18f4a7be7c7e2cede2093f82459657237cdda3ca2a96e7308b9",
+          "offset": 51140354
+        }
+      },
+      "file": "models/lg.rom",
+      "bytes": 51143185,
+      "sha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a",
+      "rowVerification": {
+        "rows": 65028,
+        "allBytesReencoded": true,
+        "originalPqPayloadExact": false
+      },
+      "vocabulary": {
+        "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+        "words": 65028,
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+      },
+      "transportSource": {
+        "id": "emlet/text-family/v1/fdb28bfdd98fc526bfbf19706a3b53606ab391a625a47457ba41a2aab7f6f297",
+        "vocabularySections": {
+          "strings": {
+            "bytes": 507989,
+            "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+          },
+          "indexes": {
+            "bytes": 130056,
+            "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+          },
+          "flags": {
+            "bytes": 65028,
+            "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+          }
+        }
+      },
+      "containerId": "emlet/text-family/v1/9313526603edf65e769ff613db11d531572ade837e4a9ae4d43b2806bd14a2d5",
+      "press": {
+        "format": "emlet/binary-asset/v1",
+        "name": "emlet-text-lg",
+        "version": "v1",
+        "kind": "bytes",
+        "role": "model",
+        "compression": "none",
+        "factory": "none",
+        "layers": [],
+        "rawBytes": 51143185,
+        "rawSha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a",
+        "compressedBytes": 51143185,
+        "compressedSha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a",
+        "pressBytes": 51143185,
+        "pressSha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a"
+      }
+    }
+  },
+  "packs": {
+    "xs": {
+      "schema": "emlet/model-pack/v1",
+      "family": "text",
+      "model": {
+        "id": "emlet/text-family/v1/547b572c581422b2180609c0f7ca67aaf9dd664e9390542f9569a43c7c16bdec",
+        "schema": "emlet/text-family/v1",
+        "size": "xs",
+        "words": 65028,
+        "dimensions": 256,
+        "storedDimensions": 256,
+        "role": "query",
+        "language": "en",
+        "normalization": "l2-v1",
+        "scoring": "output-cosine",
+        "algorithm": "emlet-deterministic",
+        "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+        "parameters": {
+          "id": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1"
+        },
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "8f8607d3a8fdfdd380c406acc0a69dced331f5aa507df0e4d2feef06c16f1d1a",
+        "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:prefix256:retrieval:l2-v1",
+        "transform": "native768-prefix256-renormalize-v1",
+        "recipe": {
+          "schema": "emlet/compressed-word-table/v1",
+          "words": 65028,
+          "dimensions": 256,
+          "role": "query",
+          "normalization": "l2-v1",
+          "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:prefix256:retrieval:l2-v1",
+          "transform": "native768-prefix256-renormalize-v1",
+          "config": {
+            "codebookCodec": "fp16",
+            "codec": "pq8",
+            "name": "pq8-s16-fp16",
+            "pca": null,
+            "subdim": 16
+          },
+          "sections": {
+            "codebooks": {
+              "bytes": 131072,
+              "columns": 16,
+              "dtype": "fp16",
+              "offset": 1040448,
+              "rows": 4096
+            },
+            "codes": {
+              "bytes": 1040448,
+              "columns": 16,
+              "dtype": "u8",
+              "offset": 0,
+              "rows": 65028
+            }
+          }
+        },
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+        "sections": {
+          "vectors": {
+            "bytes": 1171520,
+            "sha256": "fe4bb2204df3b22f520f394d7afe9217201c011ac8e7810c4ff968bfdc150fa4",
+            "offset": 0
+          },
+          "affixes": {
+            "bytes": 41984,
+            "sha256": "0ea131975f426327bef82753f6aabbf284e15298fe2eb0e4b3b7206bc11cac42",
+            "offset": 1171520
+          },
+          "metadata": {
+            "bytes": 32450,
+            "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+            "offset": 1213504
+          }
+        },
+        "file": "models/xs.rom",
+        "bytes": 1248531,
+        "sha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07",
+        "rowVerification": {
+          "rows": 65028,
+          "allBytesReencoded": false,
+          "originalPqPayloadExact": true
+        },
+        "vocabulary": {
+          "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+          "words": 65028,
+          "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+          "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+        },
+        "transportSource": {
+          "id": "emlet/text-family/v1/547b572c581422b2180609c0f7ca67aaf9dd664e9390542f9569a43c7c16bdec",
+          "vocabularySections": {
+            "strings": {
+              "bytes": 507989,
+              "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+            },
+            "indexes": {
+              "bytes": 130056,
+              "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+            },
+            "flags": {
+              "bytes": 65028,
+              "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+            }
+          }
+        },
+        "containerId": "emlet/text-family/v1/555d6893af2a8a50851c8fe59eb602d04e60592a57914c94f0039027f1d0cf5a",
+        "press": {
+          "format": "emlet/binary-asset/v1",
+          "name": "emlet-text-xs",
+          "version": "v1",
+          "kind": "bytes",
+          "role": "model",
+          "compression": "none",
+          "factory": "none",
+          "layers": [],
+          "rawBytes": 1248531,
+          "rawSha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07",
+          "compressedBytes": 1248531,
+          "compressedSha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07",
+          "pressBytes": 1248531,
+          "pressSha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07"
+        }
+      },
+      "runtime": {
+        "id": "emlet/text-runtime/v1",
+        "engine": {
+          "file": "engine.press",
+          "press": {
+            "format": "emlet/layered-press/v2",
+            "name": "emlet-shared-text-engine",
+            "version": "v1",
+            "kind": "engine",
+            "role": "code",
+            "compression": "gzip",
+            "factory": "binary",
+            "layers": [
+              {
+                "name": "open",
+                "salt": "213e4390c73ca755ab4627c76c347e6e",
+                "pepper": "77af54bb50b596ab590bc4d5d5af8eec"
+              },
+              {
+                "name": "shell",
+                "salt": "bec1bf1a57b866c4505d7ecf34b9a32e",
+                "pepper": "4bb496a0600f1fc02241f693d92c314a"
+              },
+              {
+                "name": "core",
+                "salt": "9b923b21d18f4a1eeb3fde6d9daf77d7",
+                "pepper": "d53e24d0158ec7d926958ccf1bad2740"
+              }
+            ],
+            "pressBytes": 19484,
+            "pressSha256": "0c82a582a6c30418a1963b07b6534b759a397120ee562605d0ba29757f6ca5b4",
+            "compressedBytes": 18370,
+            "compressedSha256": "69b438891282fdea2211ede30ac8373b96bcf5134b8a1d4b449cd2d9b8e7736a",
+            "rawBytes": 56791,
+            "rawSha256": "4caf50334ef82668d257cbe4619d8cf3fb6fa47d7455d25415687275442c141a"
+          }
+        }
+      },
+      "license": {
+        "id": "LicenseRef-Emlet-1.0",
+        "url": "https://github.com/basedwon/emlet/blob/master/packages/emlet/dist/LICENSE",
+        "redistribution": "subject-to-license"
+      },
+      "provenance": {
+        "source": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "8f8607d3a8fdfdd380c406acc0a69dced331f5aa507df0e4d2feef06c16f1d1a",
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices."
+      },
+      "platforms": [
+        "node",
+        "browser"
+      ],
+      "revision": "ba2e791450e74a52df29b22e69edc2290cbaec125fd5b9e47307af3d4964c996"
+    },
+    "md": {
+      "schema": "emlet/model-pack/v1",
+      "family": "text",
+      "model": {
+        "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+        "schema": "emlet/text-family/v1",
+        "size": "md",
+        "words": 65028,
+        "dimensions": 768,
+        "storedDimensions": 256,
+        "role": "query",
+        "language": "en",
+        "normalization": "l2-v1",
+        "scoring": "output-cosine",
+        "algorithm": "emlet-deterministic",
+        "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+        "parameters": {
+          "id": "emlet/native-parameters/v1/3f5f3dde6807351500a4a1ca7a7ba462546496806c5c177e370351342d49f510"
+        },
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+        "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+        "transform": "pca/a7f7679ac9e32dfcf868a753ee51fe1fe36fbe4ccaceb804747282c2e22bcf66/reconstructed-word-l2-native-compose",
+        "recipe": {
+          "format": "emlet-vector/1",
+          "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+          "role": "query",
+          "transformId": "pca/a7f7679ac9e32dfcf868a753ee51fe1fe36fbe4ccaceb804747282c2e22bcf66",
+          "dimensions": 768,
+          "components": 256,
+          "precision": "int8",
+          "normalization": "none",
+          "endian": "little"
+        },
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+        "sections": {
+          "vectors": {
+            "bytes": 17687616,
+            "sha256": "e898aff8ac0251b1db58d1cf5fede715ece440844ad1c66086c01a23c35a2e92",
+            "offset": 0
+          },
+          "affixes": {
+            "bytes": 125952,
+            "sha256": "eaafb044714deaa7a22d0bc9900e4daa9683f5a8d4e37f6c51b00e73d5059a8f",
+            "offset": 17687616
+          },
+          "metadata": {
+            "bytes": 32450,
+            "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+            "offset": 17813568
+          },
+          "binding": {
+            "bytes": 796621,
+            "sha256": "74ab92f783865e81a93dac51c33d2f2f0909e19f522a1c5ac937b9c0887187ee",
+            "offset": 17846018
+          }
+        },
+        "file": "models/md.rom",
+        "bytes": 18645230,
+        "sha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+        "rowVerification": {
+          "rows": 65028,
+          "allBytesReencoded": true,
+          "originalPqPayloadExact": false
+        },
+        "vocabulary": {
+          "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+          "words": 65028,
+          "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+          "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+        },
+        "transportSource": {
+          "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+          "vocabularySections": {
+            "strings": {
+              "bytes": 507989,
+              "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+            },
+            "indexes": {
+              "bytes": 130056,
+              "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+            },
+            "flags": {
+              "bytes": 65028,
+              "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+            }
+          }
+        },
+        "containerId": "emlet/text-family/v1/233d35c4386e83ca9cdea1894246c51a646c46349b36363d809cc8d314217402",
+        "press": {
+          "format": "emlet/binary-asset/v1",
+          "name": "emlet-text-md",
+          "version": "v1",
+          "kind": "bytes",
+          "role": "model",
+          "compression": "none",
+          "factory": "none",
+          "layers": [],
+          "rawBytes": 18645230,
+          "rawSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+          "compressedBytes": 18645230,
+          "compressedSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36",
+          "pressBytes": 18645230,
+          "pressSha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36"
+        }
+      },
+      "runtime": {
+        "id": "emlet/text-runtime/v1",
+        "engine": {
+          "file": "engine.press",
+          "press": {
+            "format": "emlet/layered-press/v2",
+            "name": "emlet-shared-text-engine",
+            "version": "v1",
+            "kind": "engine",
+            "role": "code",
+            "compression": "gzip",
+            "factory": "binary",
+            "layers": [
+              {
+                "name": "open",
+                "salt": "213e4390c73ca755ab4627c76c347e6e",
+                "pepper": "77af54bb50b596ab590bc4d5d5af8eec"
+              },
+              {
+                "name": "shell",
+                "salt": "bec1bf1a57b866c4505d7ecf34b9a32e",
+                "pepper": "4bb496a0600f1fc02241f693d92c314a"
+              },
+              {
+                "name": "core",
+                "salt": "9b923b21d18f4a1eeb3fde6d9daf77d7",
+                "pepper": "d53e24d0158ec7d926958ccf1bad2740"
+              }
+            ],
+            "pressBytes": 19484,
+            "pressSha256": "0c82a582a6c30418a1963b07b6534b759a397120ee562605d0ba29757f6ca5b4",
+            "compressedBytes": 18370,
+            "compressedSha256": "69b438891282fdea2211ede30ac8373b96bcf5134b8a1d4b449cd2d9b8e7736a",
+            "rawBytes": 56791,
+            "rawSha256": "4caf50334ef82668d257cbe4619d8cf3fb6fa47d7455d25415687275442c141a"
+          }
+        }
+      },
+      "license": {
+        "id": "LicenseRef-Emlet-1.0",
+        "url": "https://github.com/basedwon/emlet/blob/master/packages/emlet/dist/LICENSE",
+        "redistribution": "subject-to-license"
+      },
+      "provenance": {
+        "source": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices."
+      },
+      "platforms": [
+        "node",
+        "browser"
+      ],
+      "revision": "dded08ea59c46d3a6adcdf425d57b1c85e9d1dc803bbf4ada419e269b66b5860"
+    },
+    "lg": {
+      "schema": "emlet/model-pack/v1",
+      "family": "text",
+      "model": {
+        "id": "emlet/text-family/v1/fdb28bfdd98fc526bfbf19706a3b53606ab391a625a47457ba41a2aab7f6f297",
+        "schema": "emlet/text-family/v1",
+        "size": "lg",
+        "words": 65028,
+        "dimensions": 768,
+        "storedDimensions": 768,
+        "role": "query",
+        "language": "en",
+        "normalization": "l2-v1",
+        "scoring": "output-cosine",
+        "algorithm": "emlet-deterministic",
+        "algorithmRevision": "78bdc6cb78fa01f7e8326190c3845b033e744862a5825f96d994e8dd028abbc1",
+        "parameters": {
+          "id": "emlet/native-parameters/v1/3f5f3dde6807351500a4a1ca7a7ba462546496806c5c177e370351342d49f510"
+        },
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+        "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+        "transform": "native768",
+        "recipe": {
+          "format": "emlet-vector/1",
+          "spaceId": "embeddinggemma2-text-q8-v1:daa72c51243991dfcaf9f9137d2c573d8f7790c0:native768:retrieval:l2-v1",
+          "role": "query",
+          "transformId": null,
+          "dimensions": 768,
+          "components": 768,
+          "precision": "int8",
+          "normalization": "none",
+          "endian": "little"
+        },
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+        "sections": {
+          "vectors": {
+            "bytes": 50981952,
+            "sha256": "0f530259b3f2ed2d178a3f9d77f954f5b0d74faf340bf91a816098af1bae0162",
+            "offset": 0
+          },
+          "affixes": {
+            "bytes": 125952,
+            "sha256": "eaafb044714deaa7a22d0bc9900e4daa9683f5a8d4e37f6c51b00e73d5059a8f",
+            "offset": 50981952
+          },
+          "metadata": {
+            "bytes": 32450,
+            "sha256": "b4a0a1f3fdb1702e05416bb4e2d7729ecc18a9c4f5c2b65ba5f3dd54a3b91f1c",
+            "offset": 51107904
+          },
+          "binding": {
+            "bytes": 405,
+            "sha256": "48ac37d332b7e18f4a7be7c7e2cede2093f82459657237cdda3ca2a96e7308b9",
+            "offset": 51140354
+          }
+        },
+        "file": "models/lg.rom",
+        "bytes": 51143185,
+        "sha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a",
+        "rowVerification": {
+          "rows": 65028,
+          "allBytesReencoded": true,
+          "originalPqPayloadExact": false
+        },
+        "vocabulary": {
+          "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+          "words": 65028,
+          "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+          "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+        },
+        "transportSource": {
+          "id": "emlet/text-family/v1/fdb28bfdd98fc526bfbf19706a3b53606ab391a625a47457ba41a2aab7f6f297",
+          "vocabularySections": {
+            "strings": {
+              "bytes": 507989,
+              "sha256": "53848b8e05c655aa2e36b2185add965e85410c67c7f6d6742446453698dd15db"
+            },
+            "indexes": {
+              "bytes": 130056,
+              "sha256": "ba0c93ef7c7d3b3158c67056342d879a04d0d230a5ac4fea0495befb0b278627"
+            },
+            "flags": {
+              "bytes": 65028,
+              "sha256": "fc267d2e3fe7dfa8c042309e1ecfaa99345c818e4a07566af43b95cd607cdd56"
+            }
+          }
+        },
+        "containerId": "emlet/text-family/v1/9313526603edf65e769ff613db11d531572ade837e4a9ae4d43b2806bd14a2d5",
+        "press": {
+          "format": "emlet/binary-asset/v1",
+          "name": "emlet-text-lg",
+          "version": "v1",
+          "kind": "bytes",
+          "role": "model",
+          "compression": "none",
+          "factory": "none",
+          "layers": [],
+          "rawBytes": 51143185,
+          "rawSha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a",
+          "compressedBytes": 51143185,
+          "compressedSha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a",
+          "pressBytes": 51143185,
+          "pressSha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a"
+        }
+      },
+      "runtime": {
+        "id": "emlet/text-runtime/v1",
+        "engine": {
+          "file": "engine.press",
+          "press": {
+            "format": "emlet/layered-press/v2",
+            "name": "emlet-shared-text-engine",
+            "version": "v1",
+            "kind": "engine",
+            "role": "code",
+            "compression": "gzip",
+            "factory": "binary",
+            "layers": [
+              {
+                "name": "open",
+                "salt": "213e4390c73ca755ab4627c76c347e6e",
+                "pepper": "77af54bb50b596ab590bc4d5d5af8eec"
+              },
+              {
+                "name": "shell",
+                "salt": "bec1bf1a57b866c4505d7ecf34b9a32e",
+                "pepper": "4bb496a0600f1fc02241f693d92c314a"
+              },
+              {
+                "name": "core",
+                "salt": "9b923b21d18f4a1eeb3fde6d9daf77d7",
+                "pepper": "d53e24d0158ec7d926958ccf1bad2740"
+              }
+            ],
+            "pressBytes": 19484,
+            "pressSha256": "0c82a582a6c30418a1963b07b6534b759a397120ee562605d0ba29757f6ca5b4",
+            "compressedBytes": 18370,
+            "compressedSha256": "69b438891282fdea2211ede30ac8373b96bcf5134b8a1d4b449cd2d9b8e7736a",
+            "rawBytes": 56791,
+            "rawSha256": "4caf50334ef82668d257cbe4619d8cf3fb6fa47d7455d25415687275442c141a"
+          }
+        }
+      },
+      "license": {
+        "id": "LicenseRef-Emlet-1.0",
+        "url": "https://github.com/basedwon/emlet/blob/master/packages/emlet/dist/LICENSE",
+        "redistribution": "subject-to-license"
+      },
+      "provenance": {
+        "source": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+        "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8",
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices."
+      },
+      "platforms": [
+        "node",
+        "browser"
+      ],
+      "revision": "7e7b585ea4d65262f482fae87c6a28d76520059df7e7975415a9ada528e1fc6e"
+    },
+    "image": {
+      "schema": "emlet/model-pack/v1",
+      "family": "image",
+      "model": {
+        "manifest": {
+          "schema": "emlet-img/visual/v1",
+          "modelId": "emlet-vision:eeb1ba5cd2bc38b4871aab1eae2597fd7a15eff77bcdd644d86eb03a34c4709c",
+          "embeddingSpace": "gemma-prefix256:c69a34b96780491621954817d0feb1217914f1d7f7e8a1b1097936119d73a497",
+          "dimension": 256,
+          "resolution": 224,
+          "resize": 256,
+          "backbone": {
+            "file": "encoder.onnx",
+            "sha256": "8a6dcc6df9cdf76cc340f972550baf81da3e7c925a9df67847c96f40de7e2c0f"
+          },
+          "head": {
+            "file": "head.json",
+            "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+          },
+          "queryAlignment": {
+            "schema": "emlet-img/teacher-alignment/v1",
+            "embeddingSpace": "gemma-prefix256:c69a34b96780491621954817d0feb1217914f1d7f7e8a1b1097936119d73a497",
+            "teacherIdentitySha256": "c69a34b96780491621954817d0feb1217914f1d7f7e8a1b1097936119d73a497",
+            "validationReceiptSha256": "a77b0676021f0a2b0feb265b06b0e5bbd1b48cf2eb70e70845e9630c7b4a4759"
+          }
+        },
+        "files": {
+          "manifest.json": {
+            "bytes": 923,
+            "sha256": "c41945652dc9a3a5baca1099bd5aa4916ea9d35d00a2fce007c0afd78ecf52d2"
+          },
+          "encoder.onnx": {
+            "bytes": 3711290,
+            "sha256": "8a6dcc6df9cdf76cc340f972550baf81da3e7c925a9df67847c96f40de7e2c0f"
+          },
+          "head.json": {
+            "bytes": 3505162,
+            "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+          }
+        },
+        "protectedHead": {
+          "artifact": {
+            "bytes": 3505162,
+            "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+          },
+          "file": "assets/image/protected/image-head.press.js",
+          "manifest": {
+            "format": "emlet/press-rom/v1",
+            "id": "image-owned-head",
+            "revision": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d",
+            "sections": [
+              {
+                "artifact": {
+                  "bytes": 3505162,
+                  "id": "head",
+                  "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+                },
+                "codec": "identity/v1",
+                "id": "head",
+                "imports": [],
+                "kind": "model",
+                "press": {
+                  "format": "emlet/binary-asset/v1",
+                  "name": "image-owned-head/head",
+                  "version": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d/54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d",
+                  "kind": "bytes",
+                  "role": "model",
+                  "compression": "none",
+                  "factory": "none",
+                  "layers": [],
+                  "rawBytes": 3505162,
+                  "rawSha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d",
+                  "compressedBytes": 3505162,
+                  "compressedSha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d",
+                  "pressBytes": 3505162,
+                  "pressSha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+                },
+                "provenance": "Owned Image learned projection head",
+                "rawBytes": 3505162,
+                "rawSha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d",
+                "revision": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d",
+                "source": "emlet-v2/assets/image/head.json"
+              }
+            ],
+            "version": 1,
+            "rootSha256": "9f12952e27924024d737d8dba19db435e8e422f4b2bbdb70ba58f944cc18c242"
+          },
+          "raw": {
+            "bytes": 3505162,
+            "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+          }
+        },
+        "role": "visual",
+        "normalization": "l2-v1"
+      },
+      "runtime": {
+        "id": "emlet/image-runtime/v1",
+        "assets": {
+          "node.mjs": {
+            "bytes": 3062,
+            "sha256": "2c728ba9d6a177bc8b11008aa042cefc7a984c2b2d47716a30ec343fe5e3308b"
+          },
+          "browser.mjs": {
+            "bytes": 3043,
+            "sha256": "aabdc0b6fc4040a3dca63cb329211a97ca31bde1180695b5dfc7fb3eadfade0d"
+          },
+          "integrity.mjs": {
+            "bytes": 2816,
+            "sha256": "d7d1a2c181228a3ea62ff940d0c7daef09d810871c96bc29b32e5777fd358892"
+          },
+          "image-pack.mjs": {
+            "bytes": 2892,
+            "sha256": "31a91e2022972abe851f562fad3a82b147d5bc75d534ad377f93cb8946a484b7"
+          },
+          "assets/visual.mjs": {
+            "bytes": 3059,
+            "sha256": "7c7eb7eec6f595c3567c033dade4c7b34d14aa163a27d8d363457489fe514827"
+          },
+          "internal/image/adapters/visual.js": {
+            "bytes": 2510,
+            "sha256": "5861ff970eb7c4cd83850267217f2fba4c004e1240c262028df736106d1742d9"
+          },
+          "internal/image/head.mjs": {
+            "bytes": 2210,
+            "sha256": "0c380e462b59375a02c8399a9357027e27b3328392f6789d633e2b377a1d2518"
+          },
+          "internal/package.json": {
+            "bytes": 35,
+            "sha256": "7d38de102f9d211b8a221ab5943610473c4b23aeee36e9a9cf0e22848e04b9d4"
+          },
+          "assets/runtime/ort.wasm.min.mjs": {
+            "bytes": 46643,
+            "sha256": "3d3fdd65bd93916dafe781988231745253cd148592c79cc5797027a4041efdad"
+          },
+          "assets/runtime/ort-wasm-simd-threaded.mjs": {
+            "bytes": 26583,
+            "sha256": "e9ba2350c370278fc90108f1514fb9ce6a4051341ab977b5b0dca7eca9e78dfa"
+          },
+          "assets/runtime/ort-wasm-simd-threaded.wasm": {
+            "bytes": 12666427,
+            "sha256": "06b3f98e5aa2fffec1e3ac57a48bf1073828c6624e14d210750bc596c2e35d65"
+          },
+          "assets/runtime/LICENSE-ONNXRUNTIME.txt": {
+            "bytes": 1073,
+            "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+          },
+          "internal/loader/packs.js": {
+            "bytes": 2242,
+            "sha256": "0fd0557e742f97e74126f9fdc13995eba3ece1c9bb2e14229da504616b3d3e85"
+          },
+          "internal/loader/packs.mjs": {
+            "bytes": 138,
+            "sha256": "5053077e00fb3ebe23a5cb506ca363607a188a3d21e7efd3accfefab2c3772d0"
+          },
+          "internal/loader/protected/loader-core.press": {
+            "bytes": 5395,
+            "sha256": "2cfe6233d0bcfc517964d5920999d6cab850f31fd2a402027699938d6ece116d"
+          },
+          "internal/loader/protected/loader-node.press": {
+            "bytes": 8032,
+            "sha256": "caf0eb8ce03249450c6eacdfcc5fd8f95afec18e932403279414e1f791c520c9"
+          },
+          "internal/loader/protected/loader-packs.press": {
+            "bytes": 4516,
+            "sha256": "c501149bf05056ab6af18984539c5fcd0d28fcca0179834235035d45487436f8"
+          },
+          "internal/loader/protected/loader-packs-portable.press": {
+            "bytes": 4516,
+            "sha256": "947a4f428c4b4cc85ccfd3b8c6495653ec019b21883a408531f08daefeff775e"
+          },
+          "internal/image/adapters/protected/image-node.press": {
+            "bytes": 10319,
+            "sha256": "b835b0651a0b3806bde1d785689f8eee565698cadc47f6f01738be721350ca5e"
+          },
+          "assets/image/protected/image-head.press.js": {
+            "bytes": 3505162,
+            "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+          },
+          "internal/press/boot.js": {
+            "bytes": 8279,
+            "sha256": "259e92e1ea86a3249ba6995a15df027a861df82dfdff4dff7c104d4136f49dfb"
+          },
+          "internal/press/layered.mjs": {
+            "bytes": 5836,
+            "sha256": "2797b855bceabe6a5ba661b8b808c37b89b0ee4dd5c0327d594ff56247f11420"
+          },
+          "internal/press/loader-bridge.mjs": {
+            "bytes": 3130,
+            "sha256": "ab5a5b69ce5e38a4d8b2e4e1076ff1a1ccf7e67e48187b621bafb5135f1aec4f"
+          },
+          "internal/press/logical-files.mjs": {
+            "bytes": 8798,
+            "sha256": "81b401530b9e2061ba30b2311cbc2c2f401d431efbd2ae5d4375389687eb0dcf"
+          },
+          "internal/press/node22.cjs": {
+            "bytes": 422,
+            "sha256": "d359ca485af86bb4f2a84a9507d8502405f315e7485facbb09f6ad9edf1fe77c"
+          },
+          "internal/press/rom.mjs": {
+            "bytes": 16623,
+            "sha256": "0b9bb467acfcac3a3c6eae2274e7e178c308cbc28bb81b4a037ffe2efeed1e07"
+          },
+          "internal/press/runtime.cjs": {
+            "bytes": 438,
+            "sha256": "5ec6128d7b8c95d29de75d866f24c6767ff4bde33c4a24c5ce02355a104a804c"
+          },
+          "internal/press/runtime.mjs": {
+            "bytes": 7274,
+            "sha256": "c6b577f303c7876f991417f93a96a3af0e33c01782fa2922b35fb34da2fd84cd"
+          },
+          "internal/press/sync-core.cjs": {
+            "bytes": 9709,
+            "sha256": "6c9b9fb3df868d2c11673a372062fcde7d942eabc7a39ace60f445f55b11e235"
+          },
+          "internal/press/sync-entry.mjs": {
+            "bytes": 371,
+            "sha256": "30c9bbc54e8c72bc913dc35614a2dad85dfc68c7230e9c7074332d0610ef6ed8"
+          },
+          "internal/press/node-sync.cjs": {
+            "bytes": 20079,
+            "sha256": "0ca283a0b34c4f467c6f7cba1d243bd3188fb631e1e674532ce57c5ffe177a60"
+          },
+          "internal/loader/core-protected.mjs": {
+            "bytes": 2722,
+            "sha256": "129ebe48158ca2ab1ad816a189b633f54fa89e7f86438492b46bf008ee316fd5"
+          },
+          "internal/loader/core.js": {
+            "bytes": 2238,
+            "sha256": "320fe77a6fcb803fa89f70b9d7399fa3588a5a13c123843f9f435960023012ac"
+          },
+          "internal/loader/node.js": {
+            "bytes": 2340,
+            "sha256": "c02abff3a418615c9b83188a3a8a38e1a6cc0f13e9635503608ae6147c47b78b"
+          },
+          "internal/loader/packs-protected.mjs": {
+            "bytes": 2953,
+            "sha256": "34da32f1f381bd0571e789cb05bbea80d4ca8f6c4854a587c51616badc910834"
+          }
+        },
+        "dependencies": {
+          "required": {
+            "@noble/hashes": "1.8.0"
+          },
+          "native": {
+            "onnxruntime-node": "1.21.0"
+          },
+          "encodedNode": {
+            "sharp": "0.34.5"
+          },
+          "wasm": {
+            "version": "1.21.0",
+            "bundled": true
+          },
+          "backends": {
+            "node": [
+              "native",
+              "wasm"
+            ],
+            "browser": [
+              "wasm"
+            ]
+          }
+        }
+      },
+      "license": {
+        "id": "LicenseRef-Emlet-1.0",
+        "url": "https://github.com/basedwon/emlet/blob/master/packages/emlet/dist/LICENSE",
+        "redistribution": "subject-to-license"
+      },
+      "provenance": {
+        "source": "onnx-model-zoo-mobilenet-v3-small-opset18",
+        "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices."
+      },
+      "platforms": [
+        "node",
+        "browser"
+      ],
+      "revision": "89a246490ae204562c64801eeec19622761c43784796bc805072849926bf91ee"
+    }
+  },
+  "vocabulary": {
+    "file": "models/vocabulary.emv",
+    "bytes": 703780,
+    "sha256": "ea23ded290794f4844ed3c530302e3abb3fbf718577866abe0081420f0eb0d23",
+    "id": "emlet/text-vocabulary/v1/4f572ee6742ddf61b27788e21d217b1ed82a130bd9b4d12eb12691046670cf1f",
+    "words": 65028,
+    "sourceModelId": "emlet/raw-words/v1/89b1367f38a5c47423370d66c5192d649e944a658197431b52dbdda512e7c9c6",
+    "sourceWordsSha256": "a62a6525ab5331d064236ddff862641f8091add260c281aedeeb4d02c69edca8"
+  },
+  "engine": {
+    "file": "engine.press",
+    "press": {
+      "format": "emlet/layered-press/v2",
+      "name": "emlet-shared-text-engine",
+      "version": "v1",
+      "kind": "engine",
+      "role": "code",
+      "compression": "gzip",
+      "factory": "binary",
+      "layers": [
+        {
+          "name": "open",
+          "salt": "213e4390c73ca755ab4627c76c347e6e",
+          "pepper": "77af54bb50b596ab590bc4d5d5af8eec"
+        },
+        {
+          "name": "shell",
+          "salt": "bec1bf1a57b866c4505d7ecf34b9a32e",
+          "pepper": "4bb496a0600f1fc02241f693d92c314a"
+        },
+        {
+          "name": "core",
+          "salt": "9b923b21d18f4a1eeb3fde6d9daf77d7",
+          "pepper": "d53e24d0158ec7d926958ccf1bad2740"
+        }
+      ],
+      "pressBytes": 19484,
+      "pressSha256": "0c82a582a6c30418a1963b07b6534b759a397120ee562605d0ba29757f6ca5b4",
+      "compressedBytes": 18370,
+      "compressedSha256": "69b438891282fdea2211ede30ac8373b96bcf5134b8a1d4b449cd2d9b8e7736a",
+      "rawBytes": 56791,
+      "rawSha256": "4caf50334ef82668d257cbe4619d8cf3fb6fa47d7455d25415687275442c141a"
+    }
+  },
+  "image": {
+    "id": "emlet-vision:eeb1ba5cd2bc38b4871aab1eae2597fd7a15eff77bcdd644d86eb03a34c4709c",
+    "files": {
+      "manifest.json": {
+        "bytes": 923,
+        "sha256": "c41945652dc9a3a5baca1099bd5aa4916ea9d35d00a2fce007c0afd78ecf52d2"
+      },
+      "encoder.onnx": {
+        "bytes": 3711290,
+        "sha256": "8a6dcc6df9cdf76cc340f972550baf81da3e7c925a9df67847c96f40de7e2c0f"
+      },
+      "head.json": {
+        "bytes": 3505162,
+        "sha256": "54774e643d7f018be0f6ce1455999826e2358748f7f5863ee4c8e9baa4411b8d"
+      }
+    },
+    "capability": {
+      "package": "@emlet/image",
+      "version": "0.1.0",
+      "acquisition": "Optional peer, initialized on first use."
+    }
+  },
+  "browserRuntimeVersion": "1.21.0",
+  "restrictions": "Distribution subject to Emlet License v1.0 and applicable third-party terms; see the packaged LICENSE and notices.",
+  "acquisition": "XS installed by default. MD/LG via optional packages or explicit packs.",
+  "files": {
+    "LICENSE": {
+      "bytes": 2214,
+      "sha256": "c96be7b1f4a8db72af6432c42187e38eadfc7bc0c1519cfe3a7c80ed55287497"
+    },
+    "LICENSE-APACHE-2.0.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "bytes": 1718,
+      "sha256": "328c5bdf7e62332beeb92c17a470819acf3ded683f8df191e797cbac6e48ae8d"
+    },
+    "browser.mjs": {
+      "bytes": 2415,
+      "sha256": "cb5c0d392ce00467c79d019db23815d79794e41583b892f17c3dc6871ba18d6b"
+    },
+    "emlet.d.ts": {
+      "bytes": 7518,
+      "sha256": "c63894b6252514b3aeb6bc24e9830b6e2b34f9976ed8825431a249c1f2f894f7"
+    },
+    "engine.press": {
+      "bytes": 19484,
+      "sha256": "0c82a582a6c30418a1963b07b6534b759a397120ee562605d0ba29757f6ca5b4"
+    },
+    "image-browser.mjs": {
+      "bytes": 859,
+      "sha256": "bc0fe1ad06a055de65be0aec0b7744839d0f0b93527b5efe4f7914e147ed1ee2"
+    },
+    "image-node.mjs": {
+      "bytes": 735,
+      "sha256": "e715584247f0b56df3eeb5088e4aae8f8e42ccf00f1312f671bd68862fbd3590"
+    },
+    "installed.mjs": {
+      "bytes": 1961,
+      "sha256": "c32892e5ca1568dc3cfec1c5f32580e20cb6e8768a7f5ff841493e4511839384"
+    },
+    "integrity.mjs": {
+      "bytes": 2816,
+      "sha256": "d7d1a2c181228a3ea62ff940d0c7daef09d810871c96bc29b32e5777fd358892"
+    },
+    "internal/loader/browser.mjs": {
+      "bytes": 3077,
+      "sha256": "3ed41349285557d727faf505fefe614ff302092790b6ded53e4803dcd4eca6df"
+    },
+    "internal/loader/core-protected.mjs": {
+      "bytes": 2722,
+      "sha256": "129ebe48158ca2ab1ad816a189b633f54fa89e7f86438492b46bf008ee316fd5"
+    },
+    "internal/loader/core.js": {
+      "bytes": 2238,
+      "sha256": "320fe77a6fcb803fa89f70b9d7399fa3588a5a13c123843f9f435960023012ac"
+    },
+    "internal/loader/family-protected.mjs": {
+      "bytes": 2859,
+      "sha256": "e09851471094fc5d1a6e969edffe44d60454fe6583db737d4e12b2f53c5f5c03"
+    },
+    "internal/loader/family.js": {
+      "bytes": 2246,
+      "sha256": "f60b5ea5a89a654c6ada711e510dd8a8c4558035417a475da153f2445b747ca3"
+    },
+    "internal/loader/family.mjs": {
+      "bytes": 120,
+      "sha256": "52e1e4a8c0cee593ef8aa19aeca39d98a8cec90caca3c7e591cb5285a1c9420a"
+    },
+    "internal/loader/node.js": {
+      "bytes": 2340,
+      "sha256": "c02abff3a418615c9b83188a3a8a38e1a6cc0f13e9635503608ae6147c47b78b"
+    },
+    "internal/loader/packs-protected.mjs": {
+      "bytes": 2953,
+      "sha256": "34da32f1f381bd0571e789cb05bbea80d4ca8f6c4854a587c51616badc910834"
+    },
+    "internal/loader/packs.js": {
+      "bytes": 2242,
+      "sha256": "0fd0557e742f97e74126f9fdc13995eba3ece1c9bb2e14229da504616b3d3e85"
+    },
+    "internal/loader/packs.mjs": {
+      "bytes": 138,
+      "sha256": "5053077e00fb3ebe23a5cb506ca363607a188a3d21e7efd3accfefab2c3772d0"
+    },
+    "internal/loader/protected/loader-browser.press": {
+      "bytes": 8007,
+      "sha256": "2230952b440aede4075c2f0613d587ddce2f0d1bfcfb68f5bbf1c5ab984d98ca"
+    },
+    "internal/loader/protected/loader-core.press": {
+      "bytes": 5395,
+      "sha256": "2cfe6233d0bcfc517964d5920999d6cab850f31fd2a402027699938d6ece116d"
+    },
+    "internal/loader/protected/loader-family-portable.press": {
+      "bytes": 5361,
+      "sha256": "aaf1aad54287815d9a63da5f2bd4760a9f57e86c608fb61c191382afe55d8cfc"
+    },
+    "internal/loader/protected/loader-family.press": {
+      "bytes": 5361,
+      "sha256": "dc3e5c273464420093c560576a7ca8e7dcc584f9e70ffbfa3ce4966194a879fb"
+    },
+    "internal/loader/protected/loader-node.press": {
+      "bytes": 8032,
+      "sha256": "caf0eb8ce03249450c6eacdfcc5fd8f95afec18e932403279414e1f791c520c9"
+    },
+    "internal/loader/protected/loader-packs-portable.press": {
+      "bytes": 4516,
+      "sha256": "947a4f428c4b4cc85ccfd3b8c6495653ec019b21883a408531f08daefeff775e"
+    },
+    "internal/loader/protected/loader-packs.press": {
+      "bytes": 4516,
+      "sha256": "c501149bf05056ab6af18984539c5fcd0d28fcca0179834235035d45487436f8"
+    },
+    "internal/loader/protected/loader-providers.press": {
+      "bytes": 2294,
+      "sha256": "b2590a732b4c4a216603b63a10e6a8f9e72a68f2f72b3a6511538a017965f426"
+    },
+    "internal/loader/providers.js": {
+      "bytes": 2256,
+      "sha256": "f6b27805c3435391c5f275fff53a1eaf922ec2aec8048c4b634b1bebcf94fac4"
+    },
+    "internal/package.json": {
+      "bytes": 20,
+      "sha256": "dbf8353f77358bc12169b7bb7301e1978d5b503e002ee927229a8993672818fc"
+    },
+    "internal/press/boot.js": {
+      "bytes": 8279,
+      "sha256": "259e92e1ea86a3249ba6995a15df027a861df82dfdff4dff7c104d4136f49dfb"
+    },
+    "internal/press/layered.mjs": {
+      "bytes": 5836,
+      "sha256": "2797b855bceabe6a5ba661b8b808c37b89b0ee4dd5c0327d594ff56247f11420"
+    },
+    "internal/press/loader-bridge.mjs": {
+      "bytes": 3130,
+      "sha256": "ab5a5b69ce5e38a4d8b2e4e1076ff1a1ccf7e67e48187b621bafb5135f1aec4f"
+    },
+    "internal/press/logical-files.mjs": {
+      "bytes": 8798,
+      "sha256": "81b401530b9e2061ba30b2311cbc2c2f401d431efbd2ae5d4375389687eb0dcf"
+    },
+    "internal/press/node-sync.cjs": {
+      "bytes": 20079,
+      "sha256": "0ca283a0b34c4f467c6f7cba1d243bd3188fb631e1e674532ce57c5ffe177a60"
+    },
+    "internal/press/node22.cjs": {
+      "bytes": 422,
+      "sha256": "d359ca485af86bb4f2a84a9507d8502405f315e7485facbb09f6ad9edf1fe77c"
+    },
+    "internal/press/rom.mjs": {
+      "bytes": 16623,
+      "sha256": "0b9bb467acfcac3a3c6eae2274e7e178c308cbc28bb81b4a037ffe2efeed1e07"
+    },
+    "internal/press/runtime.cjs": {
+      "bytes": 438,
+      "sha256": "5ec6128d7b8c95d29de75d866f24c6767ff4bde33c4a24c5ce02355a104a804c"
+    },
+    "internal/press/runtime.mjs": {
+      "bytes": 7274,
+      "sha256": "c6b577f303c7876f991417f93a96a3af0e33c01782fa2922b35fb34da2fd84cd"
+    },
+    "internal/press/sync-core.cjs": {
+      "bytes": 9709,
+      "sha256": "6c9b9fb3df868d2c11673a372062fcde7d942eabc7a39ace60f445f55b11e235"
+    },
+    "internal/press/sync-entry.mjs": {
+      "bytes": 371,
+      "sha256": "30c9bbc54e8c72bc913dc35614a2dad85dfc68c7230e9c7074332d0610ef6ed8"
+    },
+    "models/vocabulary.emv": {
+      "bytes": 703780,
+      "sha256": "ea23ded290794f4844ed3c530302e3abb3fbf718577866abe0081420f0eb0d23"
+    },
+    "node.cjs": {
+      "bytes": 1323,
+      "sha256": "add784a5bc3fa581fa8c6311096c16e8fe0e2bd099c81d1c5f1224a8f3aae707"
+    },
+    "node.mjs": {
+      "bytes": 2525,
+      "sha256": "6c640d68f035f2a52af11649970e69e33adbc22a3e98baabfce291b7b7587800"
+    },
+    "packs/image.json": {
+      "bytes": 10422,
+      "sha256": "6df6d201d7ef01d771f59cad050c7a358b2cdd42a3eb2059ae79fb89ad85e02c"
+    },
+    "packs/lg.json": {
+      "bytes": 6142,
+      "sha256": "0e8c5050c8582ca8e4dbe158868a4e47a62446834381ffc75d5d5dbe86a8a8c4"
+    },
+    "packs/md.json": {
+      "bytes": 6307,
+      "sha256": "08873cdddbf8d6dad4a40f4717f6643b70d4eb87e83ff26c6e1f61dd641bca05"
+    },
+    "packs/xs.json": {
+      "bytes": 6466,
+      "sha256": "c4e2961b41cfa8d703d32b8c46e6c08f71ebfedf6faee029bdaf3d357a08016d"
+    },
+    "protected/facade-integrity.press": {
+      "bytes": 1645,
+      "sha256": "2635a77fb6f36bfd82215f2987d2f55c6ede4d7b052bda5c1cfb949a73a3e998"
+    },
+    "protected/facade-runtime.press": {
+      "bytes": 14326,
+      "sha256": "394e64bcb154da0107c57dad0c46626095b8e31b7df0249d71538b4798208cfa"
+    },
+    "protected/facade-session.press": {
+      "bytes": 3413,
+      "sha256": "247d66f23bf5aeb1074bd8b02275198e26249ef1c659c1f6afda7d5d46824fdd"
+    },
+    "runtime.mjs": {
+      "bytes": 2824,
+      "sha256": "0417d7293bc75be24a1cfef28af2a0d957adcd955552637975e4cc30df60ddf1"
+    },
+    "session.mjs": {
+      "bytes": 2767,
+      "sha256": "d910658878829396f1fca50cfb97ea79e95f60e5390eaac0abe33fdc0a6ed75b"
+    }
+  },
+  "modelPackages": {
+    "xs": {
+      "name": "@emlet/text-xs",
+      "version": "0.1.0",
+      "id": "emlet/text-family/v1/547b572c581422b2180609c0f7ca67aaf9dd664e9390542f9569a43c7c16bdec",
+      "revision": "ba2e791450e74a52df29b22e69edc2290cbaec125fd5b9e47307af3d4964c996",
+      "bytes": 1248531,
+      "sha256": "e332ea4a42ac23271b12bd867497781edd0111c1bd0696f9d36508177a016a07"
+    },
+    "md": {
+      "name": "@emlet/text-md",
+      "version": "0.1.0",
+      "id": "emlet/text-family/v1/6b28ecb08258665ab291da1f27a557b9c01dd9a9a36e906f7446cda2c5d2c05c",
+      "revision": "dded08ea59c46d3a6adcdf425d57b1c85e9d1dc803bbf4ada419e269b66b5860",
+      "bytes": 18645230,
+      "sha256": "043e55e157c57828d5999739176907cf703a61a3f4423b038222c6464a120e36"
+    },
+    "lg": {
+      "name": "@emlet/text-lg",
+      "version": "0.1.0",
+      "id": "emlet/text-family/v1/fdb28bfdd98fc526bfbf19706a3b53606ab391a625a47457ba41a2aab7f6f297",
+      "revision": "7e7b585ea4d65262f482fae87c6a28d76520059df7e7975415a9ada528e1fc6e",
+      "bytes": 51143185,
+      "sha256": "bff53fba643e4e707221b68a86e424baf5f314dc04909cfe25eab848a2ccf13a"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "@emlet/image",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Local 256-dimensional image embeddings for Node.js and browsers",
+  "type": "module",
+  "main": "./dist/node.mjs",
+  "exports": {
+    ".": {
+      "browser": "./dist/browser.mjs",
+      "node": "./dist/node.mjs",
+      "default": "./dist/browser.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "license": "SEE LICENSE IN dist/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/basedwon/emlet.git",
+    "directory": "packages/image"
+  },
+  "dependencies": {
+    "@noble/hashes": "1.8.0"
+  },
+  "peerDependencies": {
+    "onnxruntime-node": "1.21.0",
+    "sharp": "0.34.5"
+  },
+  "peerDependenciesMeta": {
+    "onnxruntime-node": {
+      "optional": true
+    },
+    "sharp": {
+      "optional": true
+    }
+  },
+  "author": "Basedwon <basedwon@tuta.com>",
+  "homepage": "https://github.com/basedwon/emlet/tree/master/packages/image",
+  "bugs": {
+    "url": "https://github.com/basedwon/emlet/issues"
+  },
+  "keywords": [
+    "ai",
+    "emlet",
+    "image-embeddings",
+    "image",
+    "computer-vision",
+    "image-similarity",
+    "visual-search",
+    "vector-embeddings",
+    "offline",
+    "wasm",
+    "browser",
+    "javascript",
+    "onnx"
+  ]
+}
